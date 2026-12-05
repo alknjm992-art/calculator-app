@@ -1,0 +1,20 @@
+{
+  "kind": "android",
+  "package": "com.example.calculator",
+  "app_name": "آلة حاسبة",
+  "files": [
+    ".github/workflows/build.yml",
+    "settings.gradle",
+    "build.gradle",
+    "gradle.properties",
+    "app/build.gradle",
+    "app/proguard-rules.pro",
+    "app/src/main/AndroidManifest.xml",
+    "app/src/main/java/com/example/calculator/MainActivity.java",
+    "app/src/main/res/layout/activity_main.xml",
+    "app/src/main/res/values/strings.xml",
+    "app/src/main/res/values/themes.xml",
+    ".gitignore",
+    "README.md"
+  ]
+}
